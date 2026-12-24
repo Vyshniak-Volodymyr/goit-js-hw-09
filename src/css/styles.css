@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&display=swap');
+
 *,
 *::before,
 *::after {
@@ -7,4 +9,131 @@
 body {
   margin: 0;
   font-family: system-ui, sans-serif;
+  background-color: #fff;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  max-width: 1128px;
+  margin: 24px auto;
+  padding: 0;
+  list-style: none;
+}
+
+.gallery-item {
+  flex: 0 1 360px;
+  min-width: 0;
+}
+
+.gallery-link {
+  display: block;
+  aspect-ratio: 9 / 5;
+}
+
+.gallery-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.glightbox-container .goverlay {
+  background: rgba(46, 47, 66, 0.8);
+}
+
+.glightbox-container .gslide .gslide-image img {
+  width: min(1112px, 100vw);
+  height: min(640px, 100vh - 56px);
+  object-fit: contain;
+}
+
+.glightbox-container .gslide-description.description-bottom {
+  position: absolute;
+  bottom: -28px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: transparent;
+  color: #fff;
+  text-align: center;
+}
+
+.glightbox-container .gslide-description .gdesc-inner {
+  padding: 4px 12px;
+  line-height: 20px;
+  text-shadow: 0 1px 4px #000;
+}
+
+.glightbox-container .gslide-description .gslide-desc {
+  color: #fff;
+  line-height: 20px;
+}
+
+.feedback-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  max-width: 408px;
+  padding: 24px;
+  border-radius: 8px;
+  background-color: #fff;
+  color: #2e2f42;
+  font:
+    400 16px/24px 'Montserrat',
+    sans-serif;
+  letter-spacing: 0.04em;
+}
+
+.feedback-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.feedback-form input,
+.feedback-form textarea {
+  width: 100%;
+  height: 40px;
+  padding: 7px 15px;
+  border: 1px solid #808080;
+  border-radius: 4px;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+}
+
+.feedback-form :is(input, textarea):hover {
+  border-color: #000;
+}
+
+.feedback-form :is(input, textarea):focus {
+  border-color: #808080;
+}
+
+.feedback-form textarea {
+  height: 80px;
+  resize: vertical;
+}
+
+.feedback-form button {
+  align-self: flex-start;
+  width: 95px;
+  height: 40px;
+  margin-top: 8px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4e75ff;
+  color: #fff;
+  font: inherit;
+  font-weight: 500;
+  letter-spacing: inherit;
+  cursor: pointer;
+}
+
+.feedback-form button:hover {
+  background-color: #6c8cff;
 }
