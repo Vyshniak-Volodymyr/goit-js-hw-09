@@ -1,4 +1,4 @@
-const formState = {
+let formState = {
   email: '',
   message: '',
 };
@@ -35,9 +35,10 @@ form.addEventListener('submit', event => {
     return;
   }
 
-  console.log({ email, message });
+  formState.email = email;
+  formState.message = message;
+  console.log(formState);
   localStorage.removeItem(storageKey);
   form.reset();
-  formState.email = '';
-  formState.message = '';
+  formState = { email: '', message: '' };
 });
